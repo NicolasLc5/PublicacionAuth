@@ -1,0 +1,6 @@
+@PublicacionAuth_HostAddress = http://localhost:5123
+
+GET {{PublicacionAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
